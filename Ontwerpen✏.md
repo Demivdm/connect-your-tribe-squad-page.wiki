@@ -7,7 +7,15 @@ Vervolgens heb ik 7 verschillende schetsen gemaakt. Deze schetsen heb ik eerst g
 
 ## Potlood en papier schetsen
 
-## Digitale schetsen
+## Prototype
+
+![mobile squadpage homescreen](https://user-images.githubusercontent.com/112861166/218554311-a1411c79-dd0b-4d6a-8343-67b08b9d95f8.png)
+
+![hexa card page](https://user-images.githubusercontent.com/112861166/218554328-e9c3ec21-afaa-4b27-8bff-3ccfe7d457a8.png)
+
+## Wireflow
+
+![wireflow squadpage](https://user-images.githubusercontent.com/112861166/218554390-f41bdfe8-c5e5-45b7-ad5c-3f69fd95943d.jpg)
 
 ## Inspiratie
 
