@@ -8,6 +8,7 @@ Vervolgens heb ik 7 verschillende schetsen gemaakt. Deze schetsen heb ik eerst g
 ## Potlood en papier schetsen
 
 ## Prototype
+![image](https://user-images.githubusercontent.com/112861166/219685323-af2abbb5-6181-417c-92da-4f51e5f1cd30.png)
 
 ![mobile squadpage homescreen](https://user-images.githubusercontent.com/112861166/218554311-a1411c79-dd0b-4d6a-8343-67b08b9d95f8.png)
 
