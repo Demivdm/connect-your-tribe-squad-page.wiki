@@ -18,6 +18,9 @@ Vervolgens heb ik 7 verschillende schetsen gemaakt. Deze schetsen heb ik eerst g
 
 ![wireflow squadpage](https://user-images.githubusercontent.com/112861166/218554390-f41bdfe8-c5e5-45b7-ad5c-3f69fd95943d.jpg)
 
+![new wireflow](https://user-images.githubusercontent.com/112861166/220062605-cd460344-71a3-4b08-a3f5-c2b04632789d.jpg)
+
+
 ## Inspiratie
 
 ![image](https://user-images.githubusercontent.com/112861166/218447221-4fbae3ef-97ef-40e3-80c8-fd53a1285bda.png)
