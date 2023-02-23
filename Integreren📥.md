@@ -1,3 +1,3 @@
-# Intergreren
+# Integreren
 
 Toen ik mijn pagina op de locale server wilde bekijken bleef ik dezelfde foutcode krijgen. Member was niet defined, waardoor de website niet laadde. Toen ik in de database keek was er wel een member. Het probleem was dat alles in member een array was waardoor ik niet 1 element hieruit kon selecteren zonder loop. Ik heb hulp gevraagd aan Krijn en hij heeft me laten zien waar het probleem zat. Ik moest nog een For Each loop toevoegen om aan te geven dat in members onder andere member zat. Ik heb alle aanpassingen gepusht, en de nieuwste versie ik te bekijken via mijn cyclic link.
