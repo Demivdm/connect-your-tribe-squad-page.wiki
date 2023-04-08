@@ -7,6 +7,14 @@ Vervolgens heb ik 7 verschillende schetsen gemaakt. Deze schetsen heb ik eerst g
 
 ## Potlood en papier schetsen
 
+![WhatsApp Image 2023-04-08 at 12 56 21 (2)](https://user-images.githubusercontent.com/112861166/230717557-cdca67a9-c20a-4eca-bbf3-c9dc47032828.jpeg)
+![WhatsApp Image 2023-04-08 at 12 56 21 (1)](https://user-images.githubusercontent.com/112861166/230717559-cb855351-7900-4ba2-ab7d-b1b1a34f019a.jpeg)
+![WhatsApp Image 2023-04-08 at 12 56 21](https://user-images.githubusercontent.com/112861166/230717560-87da311e-1b09-4a89-b64d-f5171f340010.jpeg)
+![WhatsApp Image 2023-04-08 at 12 56 20 (3)](https://user-images.githubusercontent.com/112861166/230717562-c08188f4-6388-4356-a4e1-bb94c0f9785a.jpeg)
+![WhatsApp Image 2023-04-08 at 12 56 20 (2)](https://user-images.githubusercontent.com/112861166/230717564-5975af87-ec46-43b5-add6-e1595456e9d4.jpeg)
+![WhatsApp Image 2023-04-08 at 12 56 20 (1)](https://user-images.githubusercontent.com/112861166/230717565-cadee5b3-6f61-40d9-8410-b12c2e5e0b8b.jpeg)
+![WhatsApp Image 2023-04-08 at 12 56 20](https://user-images.githubusercontent.com/112861166/230717566-5bccd5f5-7706-4679-8cba-b788305ff726.jpeg)
+
 ## Prototype
 ![image](https://user-images.githubusercontent.com/112861166/219685323-af2abbb5-6181-417c-92da-4f51e5f1cd30.png)
 
